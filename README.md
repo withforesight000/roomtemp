@@ -133,7 +133,7 @@ Note: `cargo-llvm-cov` is required; install it with `cargo install cargo-llvm-co
 
 ### Linting
 
-`mise run lint` runs TypeScript 7 and TypeScript 6 compatibility checks, followed by Biome 2.5.15.
+`mise run lint` runs TypeScript 7 and TypeScript 6 compatibility checks, followed by Biome 2.6.12.
 
 Run all frontend checks:
 
